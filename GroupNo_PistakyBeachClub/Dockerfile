@@ -8,4 +8,4 @@ USER pistaky
 VOLUME /data
 EXPOSE 8000 8001
 HEALTHCHECK --interval=30s --timeout=5s CMD python -c "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/healthz',timeout=4)"
-CMD ["python", "main.py"]
+CMD sh -c "python manage.py create-owner || true; python main.py"
