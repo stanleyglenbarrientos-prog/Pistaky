@@ -8,4 +8,4 @@ USER pistaky
 VOLUME /data
 EXPOSE 8000 8001
 HEALTHCHECK --interval=30s --timeout=5s CMD python -c "import urllib.request;urllib.request.urlopen('http://127.0.0.1:8000/healthz',timeout=4)"
-CMD sh -c 'printf "OWN01\nOwner\n" | python manage.py create-owner --password "$PISTAKY_OWNER_PASSWORD" || true; python seed.py || true; python main.py'
+CMD sh -c 'printf "OWN01\nOwner\n" | python manage.py create-owner --password "$PISTAKY_OWNER_PASSWORD" || true; printf "Cashier\nCSH01\nCashier\n" | python manage.py create-staff --password "$PISTAKY_CASHIER_PIN" || true; printf "Server\nSRV01\nServer\n" | python manage.py create-staff --password "1111" || true; python main.py'
