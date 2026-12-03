@@ -1,0 +1,28 @@
+# Production layout: Caddy handles HTTPS; the Python app is never exposed directly.
+#   public site : https://$PUBLIC_DOMAIN   (guests, cashier, servers)
+#   owner site  : https://$OWNER_DOMAIN    (owner only, separate address)
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    environment:
+      PISTAKY_SECURE: "1"
+      PISTAKY_TRUST_PROXY: "1"
+      PISTAKY_OWNER_PORT: "8001"
+      PISTAKY_OWNER_HOST: "0.0.0.0"
+    volumes:
+      - pistaky-data:/data
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    ports: ["80:80", "443:443"]
+    environment:
+      PUBLIC_DOMAIN: ${PUBLIC_DOMAIN}
+      OWNER_DOMAIN: ${OWNER_DOMAIN}
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+    depends_on: [app]
+volumes:
+  pistaky-data:
+  caddy-data:

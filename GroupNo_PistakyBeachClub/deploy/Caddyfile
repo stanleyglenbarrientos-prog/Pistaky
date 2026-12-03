@@ -1,0 +1,12 @@
+{$PUBLIC_DOMAIN} {
+	encode gzip
+	reverse_proxy app:8000
+}
+
+{$OWNER_DOMAIN} {
+	encode gzip
+	# Optional extra lock: only your own IP may even reach the owner login.
+	# @outside not remote_ip 203.0.113.10
+	# respond @outside 404
+	reverse_proxy app:8001
+}

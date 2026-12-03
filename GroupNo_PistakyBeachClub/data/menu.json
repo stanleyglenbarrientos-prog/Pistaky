@@ -1,0 +1,128 @@
+[
+  {
+    "id": "D001",
+    "name": "Pistaky Red Sunset",
+    "category": "Cocktails",
+    "price": 280.0,
+    "stock": 40,
+    "low_stock_level": 5,
+    "available": true
+  },
+  {
+    "id": "D002",
+    "name": "Mango Margarita",
+    "category": "Cocktails",
+    "price": 260.0,
+    "stock": 35,
+    "low_stock_level": 5,
+    "available": true
+  },
+  {
+    "id": "D003",
+    "name": "Blue Lagoon",
+    "category": "Cocktails",
+    "price": 250.0,
+    "stock": 30,
+    "low_stock_level": 5,
+    "available": true
+  },
+  {
+    "id": "D004",
+    "name": "Long Island Iced Tea",
+    "category": "Cocktails",
+    "price": 320.0,
+    "stock": 25,
+    "low_stock_level": 5,
+    "available": true
+  },
+  {
+    "id": "D005",
+    "name": "San Miguel Pale Pilsen",
+    "category": "Beer",
+    "price": 90.0,
+    "stock": 120,
+    "low_stock_level": 5,
+    "available": true
+  },
+  {
+    "id": "D006",
+    "name": "Red Horse Stallion",
+    "category": "Beer",
+    "price": 100.0,
+    "stock": 100,
+    "low_stock_level": 5,
+    "available": true
+  },
+  {
+    "id": "D007",
+    "name": "Tanduay Rhum Bucket",
+    "category": "Spirits",
+    "price": 450.0,
+    "stock": 20,
+    "low_stock_level": 5,
+    "available": true
+  },
+  {
+    "id": "D008",
+    "name": "Gin Tonic",
+    "category": "Spirits",
+    "price": 210.0,
+    "stock": 4,
+    "low_stock_level": 5,
+    "available": true
+  },
+  {
+    "id": "D009",
+    "name": "Fresh Buko Juice",
+    "category": "Non-alcoholic",
+    "price": 80.0,
+    "stock": 50,
+    "low_stock_level": 5,
+    "available": true
+  },
+  {
+    "id": "D010",
+    "name": "Iced Tea Pitcher",
+    "category": "Non-alcoholic",
+    "price": 120.0,
+    "stock": 3,
+    "low_stock_level": 5,
+    "available": true
+  },
+  {
+    "id": "D011",
+    "name": "Nachos Platter",
+    "category": "Snacks",
+    "price": 240.0,
+    "stock": 18,
+    "low_stock_level": 5,
+    "available": true
+  },
+  {
+    "id": "D012",
+    "name": "Calamari Rings",
+    "category": "Snacks",
+    "price": 260.0,
+    "stock": 15,
+    "low_stock_level": 5,
+    "available": true
+  },
+  {
+    "id": "D013",
+    "name": "Sisig Fries",
+    "category": "Snacks",
+    "price": 230.0,
+    "stock": 12,
+    "low_stock_level": 5,
+    "available": true
+  },
+  {
+    "id": "D014",
+    "name": "Fruit Platter",
+    "category": "Snacks",
+    "price": 300.0,
+    "stock": 10,
+    "low_stock_level": 5,
+    "available": true
+  }
+]

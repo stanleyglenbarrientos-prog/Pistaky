@@ -1,0 +1,58 @@
+[
+  {
+    "id": "CSH01",
+    "name": "Maria Santos",
+    "role": "Cashier",
+    "pin_hash": "ec93bb48201dd137$1a5dcef967c3e21c6d78ca4df01702b68db46068a6a74ff4840763a981a145dc",
+    "on_duty": true
+  },
+  {
+    "id": "CSH02",
+    "name": "Jose Ramirez",
+    "role": "Cashier",
+    "pin_hash": "31e8821f5970edb2$0df89d185871649a3277edf5a87b140be88f2ac8a031c4946b1457a353a23334",
+    "on_duty": true
+  },
+  {
+    "id": "OWN01",
+    "name": "Pistaky Owner",
+    "role": "Owner",
+    "pin_hash": "4eeb2231623747a6$2d2efeb389d4ea49036616831d38c93e23a61b9718a0c6e292a4c070fc5a4b37",
+    "on_duty": false
+  },
+  {
+    "id": "SRV01",
+    "name": "Ana Reyes",
+    "role": "Server",
+    "pin_hash": "9f7a21d0b327198a$dff9a0bc07deb91bbe81b0652ec8180d79d10be3c6e02a4c57da4828320ede2b",
+    "on_duty": true
+  },
+  {
+    "id": "SRV02",
+    "name": "Ben Cruz",
+    "role": "Server",
+    "pin_hash": "724a8dea9971611e$91de9ec4242a083fb319a17de3e0c82229fe3dfbf50069082b37f9990382783b",
+    "on_duty": true
+  },
+  {
+    "id": "SRV03",
+    "name": "Carla Dizon",
+    "role": "Server",
+    "pin_hash": "09d727b076283932$7d6b113a3523101d56e823c92f83f50d97bbf1a6b5adcbe605570f549b8e79ad",
+    "on_duty": true
+  },
+  {
+    "id": "SRV04",
+    "name": "Dan Flores",
+    "role": "Server",
+    "pin_hash": "cf03151769b920ac$4497cdca6f4619c07fab31a036dafaee0a358c7a6d3660d6b22731fe3188bc82",
+    "on_duty": true
+  },
+  {
+    "id": "SRV05",
+    "name": "Ella Gomez",
+    "role": "Server",
+    "pin_hash": "ca8f3cbff99133e8$52b0018e465c7027acd40b2f978cb11407e2d09ebbb1f3384121a2b0adec1cf5",
+    "on_duty": false
+  }
+]

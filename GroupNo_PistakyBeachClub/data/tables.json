@@ -1,0 +1,62 @@
+[
+  {
+    "id": "T01",
+    "seats": 2,
+    "zone": "Beachfront"
+  },
+  {
+    "id": "T02",
+    "seats": 2,
+    "zone": "Beachfront"
+  },
+  {
+    "id": "T03",
+    "seats": 4,
+    "zone": "Beachfront"
+  },
+  {
+    "id": "T04",
+    "seats": 4,
+    "zone": "Beachfront"
+  },
+  {
+    "id": "T05",
+    "seats": 4,
+    "zone": "Poolside"
+  },
+  {
+    "id": "T06",
+    "seats": 4,
+    "zone": "Poolside"
+  },
+  {
+    "id": "T07",
+    "seats": 6,
+    "zone": "Poolside"
+  },
+  {
+    "id": "T08",
+    "seats": 6,
+    "zone": "Lounge"
+  },
+  {
+    "id": "T09",
+    "seats": 6,
+    "zone": "Lounge"
+  },
+  {
+    "id": "T10",
+    "seats": 8,
+    "zone": "Lounge"
+  },
+  {
+    "id": "T11",
+    "seats": 4,
+    "zone": "Garden"
+  },
+  {
+    "id": "T12",
+    "seats": 6,
+    "zone": "Garden"
+  }
+]
